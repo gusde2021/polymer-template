@@ -118,6 +118,7 @@ do-it:
     echo "Running the full E2E flow..."
     just set-contracts optimism XCounter false && just set-contracts base XCounter false
     just deploy optimism base
+    just sanity-check
     just create-channel
     just send-packet optimism
     echo "You've done it!"
